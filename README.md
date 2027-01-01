@@ -16,13 +16,3 @@ Most of my code is in private repositories. I'll be sharing some small public ex
 ## Find me
 
 [X](https://x.com/CA5E_) · [YouTube](https://www.youtube.com/@C85E) · [Dovoke](https://dovoke.app)
-
-
-
-
-
-
-
-
-
-
